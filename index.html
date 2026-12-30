@@ -828,7 +828,59 @@ nav .pill{padding:0 clamp(12px,1.08vw,21px)}
  .founderFunnelRow{padding:6px 0;gap:8px;line-height:1.2}
  .founderSignal{padding:10px 12px;border-radius:20px}.founderSignal h3{margin:0 0 3px}.founderSignal small{margin-top:3px}
 }
-</style></head>
+
+
+/* Overview is a scrolling command centre, not a one-viewport summary. */
+.stack:has(>.founderModeBar){gap:22px}
+.home-priority{padding:22px 24px;background:linear-gradient(130deg,#fffdfa,#fff7ed);border:1px solid #fff;display:grid;gap:14px}
+.home-priority-head .home-glyph{background:#ffead0;color:#9e6419}
+.home-priority-head{gap:10px;flex-wrap:wrap}.home-priority-head h2{font-size:23px}
+.home-priority-count{margin-left:3px;background:#ffe9ca;color:#965520;border-radius:20px;padding:4px 11px;font-size:15px;font-weight:700}
+.home-priority-caption{color:#79664e;font-size:14px;line-height:1.45}
+.home-priority-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.home-priority-item{display:flex;gap:13px;align-items:flex-start;text-align:left;background:#fffefd;border:1px solid #f0dfc8;border-radius:18px;padding:17px 19px;min-width:0;transition:box-shadow .2s,transform .2s}
+.home-priority-item:hover{transform:translateY(-2px);box-shadow:0 6px 20px #85583012}
+.home-priority-item>.home-glyph{background:#fce8c8;color:#a86f1d;width:39px;height:39px;border-radius:12px}
+.home-priority-level2{background:#fffaf7;border-color:#efc9b8}.home-priority-level2>.home-glyph{background:#fbe2d9;color:#ae5438}
+.home-priority-item>div{flex:1;min-width:0}.home-priority-item small{font-weight:640;font-size:12px;color:#946526}
+.home-priority-level2 small{color:#a9573f}.home-priority-item h3{margin:5px 0 7px;font-size:20px;line-height:1.28;color:#273d57;font-weight:670;letter-spacing:-.025em}
+.home-priority-item p{font-size:13px;line-height:1.5;color:#5e6572;overflow-wrap:anywhere}
+.home-priority-cta{font-size:13px;font-weight:650;display:inline-flex;gap:5px;align-items:center;margin-top:12px;color:#2d69a8}
+.home-priority-link{white-space:nowrap;font-size:13px}
+.home-section-title{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:9px 0 -7px}
+.home-section-title h2{font-size:25px;font-weight:610;color:#25394f;letter-spacing:-.04em}
+.home-section-title p{font-size:13px;color:#657c97}
+.founderBlock{padding:24px;gap:16px;border-radius:28px}.founderBlockHead h2{font-size:21px}
+.founderPlatformRow{padding:13px 0;font-size:13px}.founderTableHead{font-size:11px}
+.founderFormatTable td{padding:12px 6px;font-size:13px}.founderFormatTable th{font-size:11px;padding:9px 6px}
+.founderFormatTable td:first-child button{font-size:13px}.founderFormatTable td:first-child small{font-size:11px}
+.founderHint,.founderFootnote{font-size:12px;line-height:1.5}.founderFormatInsight{padding:11px 12px}.founderFormatInsight b{font-size:14px}.founderFormatInsight small{font-size:12px}
+.founderPlatformSummary>strong{font-size:34px}.founderPlatformSummary>span{font-size:12px}
+.home-dept-grid,.home-content-insights,.home-launch-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:stretch}
+.home-dept-card,.home-insight-card,.home-dept-grid>.card,.home-launch-work>.card{background:#ffffffc9;display:flex;flex-direction:column;gap:16px;padding:23px;min-width:0}
+.home-dept-card>.bar{gap:8px;flex-wrap:wrap}.home-dept-card .home-card-title h2,.home-insight-card h2{font-size:20px}
+.home-dept-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.home-dept-metrics>div{background:#edf4fc;border-radius:14px;padding:13px 12px;display:grid;gap:7px;min-width:0}
+.home-dept-metrics small{font-size:12px;color:#59728e}.home-dept-metrics strong{font-size:clamp(18px,2.1vw,28px);font-weight:600;letter-spacing:-.045em;color:#1c3e65;overflow-wrap:anywhere}
+.home-dept-reading{padding:3px 0;display:grid;gap:6px;line-height:1.5;color:#385774;font-size:15px}
+.home-dept-reading small{font-size:13px;color:#687d94}.home-dept-actions{margin-top:auto;flex-wrap:wrap;gap:12px}
+.home-dept-grid .home-products-list,.home-dept-grid .home-team-total{margin-top:0}
+.home-dept-grid .home-team-link{margin-top:auto}.home-dept-grid .home-product{padding:5px 0}
+.home-insight-card{justify-content:space-between;min-height:235px;align-items:flex-start}
+.home-insight-main h3{font-size:23px;font-weight:600;color:#25476c;letter-spacing:-.035em;line-height:1.2}
+.home-insight-main p{color:#5d7691;font-size:14px;line-height:1.5;margin-top:10px}
+.home-radar-stats{display:flex;gap:28px;flex-wrap:wrap}.home-radar-stats strong{font-size:34px;letter-spacing:-.05em;line-height:1.1;color:#204267;font-weight:600}
+.home-radar-stats small{display:block;font-size:12px;color:#6b8097;font-weight:500;letter-spacing:0;margin-top:7px}.home-insight-card .pill{margin-top:auto}
+.home-launch-work .home-task-list{margin:0}.home-launch-work .home-task-list li{padding:12px 0}
+.home-launch-work .home-team-total{margin:0}.home-launch-work .home-blank{margin-top:0}
+.home-launch-work .home-content{align-self:flex-start}
+.founderKpi{min-height:116px;padding:17px 19px;gap:9px}
+.founderKpi>strong{font-size:clamp(23px,2.4vw,36px)}.founderKpiDetail{font-size:12px}
+@media(max-width:1100px){.home-dept-metrics{gap:6px}.home-dept-metrics>div{padding:11px 8px}.founderBlock{padding:18px}.founderPlatformRow{font-size:11px}.founderTableHead{font-size:9px}}
+@media(max-width:900px){.home-priority-grid,.home-dept-grid,.home-content-insights,.home-launch-work{grid-template-columns:1fr}.home-priority{padding:19px}.home-priority-item{padding:15px}.home-priority-item h3{font-size:18px}.founderBlock{gap:13px}.home-insight-card{min-height:0}.home-section-title h2{font-size:22px}}
+@media(max-width:500px){.stack:has(>.founderModeBar){gap:17px}.home-priority{padding:15px;gap:11px}.home-priority-head h2{font-size:19px}.home-priority-caption{font-size:12px}.home-priority-item{padding:12px;gap:9px}.home-priority-item>.home-glyph{width:30px;height:30px}.home-priority-item h3{font-size:17px}.home-priority-link{font-size:11px}.home-dept-card,.home-dept-grid>.card,.home-insight-card,.home-launch-work>.card{padding:16px}.home-dept-metrics strong{font-size:19px}.home-dept-metrics small{font-size:10px}.founderKpi{padding:12px;min-height:110px}.founderKpiDetail{font-size:10px}.founderBlock{padding:14px;gap:12px}.founderPlatformRow{font-size:10px;padding:10px 0}.founderTableHead{font-size:8px}.founderBlockHead h2{font-size:16px}.founderPlatformSummary>strong{font-size:27px}.founderFootnote,.founderHint{font-size:10px}.founderFormatTable td{font-size:12px}}
+
+.home-platform-total-graph{margin-top:auto;padding-top:10px;border-top:1px solid #e6edf7}.home-platform-total-graph>.bar small{font-size:11px;color:#597792}.home-platform-total-graph .home-trend{height:74px;margin-top:8px}.home-platform-total-graph~.founderFootnote{margin-top:0}</style></head>
 <body class="boot"><section id="welcome" aria-label="Приветствие"><div class="startbrand"></div><div class="introframe"><div class="orbslot"></div><div class="progressbar"><span></span></div><div class="greeting"><h1>Приветствую, Яна!</h1></div></div></section><div id="workspace" inert><div id="ambient"></div>
 <header><div class="shell top"><button class="logo" data-go="0" aria-label="Brain Programming, на главную"><span id="mark"></span><span>Brain<br>Programming</span></button>
 <nav id="tabs"></nav><div class="utilities" id="tools"></div></div></header>
@@ -2292,14 +2344,14 @@ function homeMiniTrend(net){
 }
 function homePlatformGrowth(){
  const isLatest=end===180, total=audienceAt(end), delta=total-audienceAt(end-span);
- const allocated=homePlatforms.map(x=>Math.floor(A.leads*x.share));
+ const allocated=homePlatforms.map(x=>Math.floor(A.leads*x.share)); const stride=Math.max(1,Math.ceil(span/40));const trend=Array.from({length:Math.ceil(span/stride)},(_,i)=>audienceAt(end-span+i*stride));trend.push(total);
  return `<section class="card founderBlock founderPlatforms"><div class="bar founderBlockHead"><span class="home-card-title"><i class="home-glyph">${icon('UsersRound',18)}</i><h2>Динамика площадок</h2></span>${jump('data-audience="0"','Подробнее по площадкам')}</div>
  <div class="founderPlatformSummary"><strong>${num(total)}</strong><span>подписок ${isLatest?'на 30 декабря':'· модель за период'}</span><span class="founderPositive">${delta>=0?'+':''}${num(delta)} за период</span></div>
  <div class="founderPlatformTable"><div class="founderPlatformRow founderTableHead"><span>Площадка</span><span>Подписчики</span><span>Прирост¹</span><span>Динамика¹</span><span>Заявки¹</span></div>
  ${homePlatforms.map((p,i)=>{
  const start=audienceAt(end-span,p.net),cur=audienceAt(end,p.net),growth=cur-start;
  return `<button class="founderPlatformRow" data-audience="${p.net}" aria-label="Динамика ${p.name}"><span class="founderPlatformName"><i style="--platform:${p.color}">${p.tag}</i><span>${p.name}</span></span><b>${num(cur)}</b><span class="founderPlatformChange"><b>${growth>=0?'+':''}${num(growth)}</b><small>${growth>=0?'+':''}${pct(div(growth,start)*100)}</small></span>${homeMiniTrend(p.net)}<b>${num(allocated[i])}</b></button>`}).join('')}</div>
- <p class="founderFootnote">¹ Прирост и заявки — модель за выбранный период. Без атрибуции: ${num(Math.max(0,A.leads-allocated.reduce((a,b)=>a+b,0)))} заявок. Публичный срез подписок — 30 декабря.</p></section>`;
+ <div class="home-platform-total-graph"><div class="bar"><small>Общий прирост подписок · модель</small><small>${delta>=0?"+":""}${num(delta)}</small></div>${homeTrend(trend,"homeTotalAudience","Общая динамика подписок")}<div class="home-chart-dates"><span>${date(now[0].date)}</span><span>${date(now.at(-1).date)}</span></div></div><p class="founderFootnote">¹ Прирост и заявки — модель за выбранный период. Без атрибуции: ${num(Math.max(0,A.leads-allocated.reduce((a,b)=>a+b,0)))} заявок. Публичный срез подписок — 30 декабря.</p></section>`;
 }
 const homeFormatSpec=[
  {net:1,name:'Reels',subRate:3.2,leadRate:.8,payRate:.11},
@@ -2348,23 +2400,108 @@ function homeLaunchFunnel(m){
  <div class="founderFormatInsight"><i class="home-glyph">${icon('Target',16)}</i><span><b>Темп до эфира: ${num(m.pace)} из ${num(m.need)} регистраций в день</b><small>При текущем темпе прогноз на ${m.launchDate} — ${pct(div(m.forecast,m.target)*100)} плана.</small></span></div>
  <p class="founderFootnote">Демонстрационная модель. После эфира участники, заявки и оплаты меняются с прогноза на факт.</p></section>`;
 }
-function homeSignals(launch,m){
- if(launch)return `<div class="founderSignalGrid founderLaunchSignals"><section class="card founderSignal"><i class="home-glyph">${icon('FileText',18)}</i><div><h3>Готовность прогрева</h3><div class="founderReadyLine"><b>6 опубликовано</b><span>3 запланировано · 3 осталось</span></div><div class="home-production-meter" role="progressbar" aria-label="Готовность контента" aria-valuemin="0" aria-valuemax="${homePlannedPosts}" aria-valuenow="${homeReadyPosts}">${Array.from({length:homePlannedPosts},(_,i)=>`<i class="${i<6?'founderPublished':i<homeReadyPosts?'home-post-done':''}"></i>`).join('')}</div></div><button class="link founderMore" data-home-content="0">Контент ${icon('ArrowUpRight',14)}</button></section>
- <section class="card founderSignal founderAttention"><i class="home-glyph">${icon('Flag',18)}</i><div><h3>Решение за Яной · сегодня</h3><b>Утвердить тему эфира</b><small>Иначе сдвинется подготовка сценария и анонса.</small></div><button class="link founderMore" data-home-content="0">К контенту ${icon('ArrowUpRight',14)}</button></section></div>`;
- const mt=meetingStats(),p=bestPost(postList(0));
- const signalTitle=p?`«${escPost(p.title)}»`:'Последние публикации';
- return `<div class="founderSignalGrid"><section class="card founderSignal"><i class="home-glyph">${icon('Sparkles',18)}</i><div><h3>Контентный сигнал</h3><b>${signalTitle}</b><small>${p?ratioMetric(p.ratio)+' к медиане просмотров · проверить конверсию.':'Проверить свежие материалы на площадках.'}</small></div><button class="link founderMore" data-home-content="${p?.net||0}">Разобрать ${icon('ArrowUpRight',14)}</button></section>
- <section class="card founderSignal"><i class="home-glyph">${icon('ScanLine',18)}</i><div><h3>Радар рынка</h3><b>${textRadar.length} материалов · ${trendAccounts.length} аккаунта</b><small>Выбрать темы из статей и дискуссий для следующего теста.</small></div><button class="link founderMore" data-home-content="6">Trendwatching ${icon('ArrowUpRight',14)}</button></section>
- <section class="card founderSignal ${mt.overdue?'founderAttention':''}"><i class="home-glyph">${icon('ListChecks',18)}</i><div><h3>Требует внимания</h3><b>${mt.overdue?num(mt.overdue)+' просроченных задач':'Просроченных задач нет'}</b><small>${mt.overdue?escPost(mt.overdueTitle):'Команда выполняет задачи в срок (демо).'}</small></div><button class="link founderMore" data-act="${mt.overdue?'overdue':'assistant'}">${mt.overdue?'К задачам':'Подробнее'} ${icon('ArrowUpRight',14)}</button></section></div>`;
+function homeProducts() {
+ const products = byCourse.slice().sort((a,b) => b.sales - a.sales);
+ const scale = Math.max(1, ...products.map(product => product.sales));
+ const previous = group('course', courses, oldRows);
+ return `<section class="card home-products">
+ <div class="home-card-title"><span class="home-glyph">${icon('Layers',19)}</span><h2>Рост по продуктам</h2></div>
+ ${products.length ? `<div class="home-products-list">${products.map(product => {
+  const baseline = previous[product.i];
+  const delta = change(product.sales, baseline.sales);
+  return `<button class="home-product" data-coursecard="${product.i}" style="--product-color:${homeProductColors[product.i]}">
+   <span class="home-product-icon">${icon(homeProductIcons[product.i],17)}</span>
+   <div class="home-product-name"><h3>${product.name}</h3><p class="home-muted">Завершили программу · ${num(product.graduates)}</p></div>
+   <div class="home-product-sales"><strong>${num(product.sales)} <small>${product.sales%10===1&&product.sales%100!==11?'участница':[2,3,4].includes(product.sales%10)&&![12,13,14].includes(product.sales%100)?'участницы':'участниц'}</small></strong><span class="${product.sales < baseline.sales ? 'home-product-down' : ''}">${delta}</span></div>
+   <div class="home-meter" aria-hidden="true"><i style="--amount:${100 * product.sales / scale}%"></i></div></button>`;
+ }).join('')}</div>` : '<p class="home-muted home-blank">За этот период заявок по продуктам не было.</p>'}
+ </section>`;
 }
+
+function homeTeam() {
+ const teamStats = meetingStats();
+ return `<section class="card home-team">
+ <div class="home-card-title"><span class="home-glyph">${icon('ListChecks',19)}</span><h2>Прогресс команды</h2></div>
+ <div class="home-team-total"><strong>${num(teamStats.done)}</strong><span>из ${num(teamStats.tasks)} задач после встреч выполнено</span></div>
+ <div class="home-meter" aria-hidden="true"><i style="--amount:${100 * div(teamStats.done, teamStats.tasks)}%"></i></div>
+ ${teamStats.overdue ? `<button data-act="overdue" class="home-overdue"><span></span><div><b>Просрочено · ${num(teamStats.overdue)}</b><p>${teamStats.overdueTitle}</p></div></button>` : '<p class="home-muted home-blank">Просроченных задач нет.</p>'}
+ <button class="link home-team-link" data-go="4">К встречам команды ${icon('ArrowRight',15)}</button>
+ </section>`;
+}
+
+function homeLaunchProgress() {
+ return `<section class="card home-production">
+ <div class="home-card-title"><span class="home-glyph">${icon('FileText',19)}</span><h2>Готовность контента</h2></div>
+ <div class="home-team-total"><strong>${homeReadyPosts}</strong><span>из ${homePlannedPosts} публикаций готовы</span></div>
+ <div class="home-production-meter" role="progressbar" aria-label="Готовность публикаций" aria-valuemin="0" aria-valuemax="${homePlannedPosts}" aria-valuenow="${homeReadyPosts}">${Array.from({length: homePlannedPosts}, (_, i) => `<i${i < homeReadyPosts ? ' class="home-post-done"' : ''}></i>`).join('')}</div>
+ <p class="home-muted home-blank">Осталось подготовить анонс эфира, письмо и пост с программой запуска.</p>
+ </section>`;
+}
+
+function homeLaunchTasks() {
+ return `<section class="card home-launch-tasks">
+ <div class="home-card-title"><span class="home-glyph">${icon('ListTodo',19)}</span><h2>Что нужно сделать</h2></div>
+ <ol class="home-task-list">
+ <li><span class="home-task-dot home-task-alert"></span><div><strong>Утвердить тему эфира</strong><small>Яна · ближайшее решение</small></div></li>
+ <li><span class="home-task-dot"></span><div><strong>Собрать сценарий</strong><small>Редакция · после согласования темы</small></div></li>
+ <li><span class="home-task-dot"></span><div><strong>Подготовить анонс</strong><small>Контент-команда · после готовности сценария</small></div></li>
+ </ol>
+ </section>`;
+}
+
+function homeRevenue() {
+ const target = plan('revenue');
+ const percent = 100 * div(A.revenue, target);
+ const growth = inc(A.revenue, B.revenue);
+ const data = seriesOf(now,'revenue').map(item => item.n);
+ return `<section class="card home-revenue">
+ <div class="home-card-title"><span class="home-glyph">${icon('Wallet',19)}</span><h2>Динамика выручки</h2>${jump('data-metric="revenue"','Сравнить выручку')}</div>
+ <div class="home-revenue-amount"><strong>${rub(A.revenue)}</strong><small>${growth === null ? 'Нет базы для сравнения' : `${growth > 0 ? '+' : ''}${pct(growth)} к прошлому периоду`}</small></div>
+ <div class="home-revenue-chart">${homeTrend(data,'homeRevenueFill','График выручки по дням')}<div class="home-chart-dates"><span>${date(now[0].date)}</span>${span>1?`<span>${date(now.at(-1).date)}</span>`:''}</div></div>
+ <div class="home-revenue-plan"><strong>${pct(percent)}</strong><small>${planLabel()} · ${rub(target)}</small><div class="home-meter"><i style="--amount:${Math.min(100,percent)}%"></i></div></div>
+ </section>`;
+}
+
+
+function homePriority(launch,m){
+ const mt=meetingStats(), red=events.filter(e=>e.risk===2).length, s=deptReading(1), mk=deptReading(2), pr=deptReading(3);
+ const items=[];
+ if(launch){
+  items.push({label:'Решение за Яной · запуск',title:'Утвердить тему эфира',detail:'От решения зависят сценарий и анонс.',level:2,icon:'Flag',action:'data-home-content="0"',cta:'К контенту'});
+  if(m.pace<m.need)items.push({label:'Запуск · трафик',title:'Не хватает регистраций',detail:'Сейчас '+num(m.pace)+' в день, нужно '+num(m.need)+'. Прогноз '+num(m.forecast)+' из '+num(m.target)+'.',level:1,icon:'TrendingUp',action:'data-go="2"',cta:'К маркетингу'});
+ }
+ if(red)items.push({label:'Продажи · критично',title:num(red)+' заявки с критической оценкой',detail:s.text,level:2,icon:'ShieldAlert',action:'data-act="critical"',cta:'Проверить заявки'});
+ else if(s.level)items.push({label:'Продажи · план',title:'Проверить менеджера',detail:s.text,level:1,icon:'PhoneCall',action:s.link,cta:s.cta});
+ if(mt.overdue)items.push({label:'Команда · сроки',title:num(mt.overdue)+' просроченных задач',detail:escPost(mt.overdueTitle),level:1,icon:'ListChecks',action:'data-act="overdue"',cta:'К задачам'});
+ if(mk.level)items.push({label:'Маркетинг · бюджет',title:mk.level===2?'Расходы превысили план':'Проверить стоимость оплаты',detail:mk.text+' '+mk.extra,level:mk.level,icon:'Target',action:mk.link,cta:mk.cta});
+ if(pr.level)items.push({label:'Продукты · удержание',title:num(Math.max(0,A.sales-A.starts))+' участниц пока не начали',detail:pr.extra,level:1,icon:'BookOpen',action:pr.link,cta:pr.cta});
+ items.sort((a,b)=>b.level-a.level); const urgent=items.filter(x=>x.level===2).length;
+ return '<section class="card home-priority" aria-label="Требует внимания"><div class="bar home-priority-head"><div class="home-card-title"><i class="home-glyph">'+icon('TriangleAlert',20)+'</i><h2>Требует внимания</h2><span class="home-priority-count">'+items.length+'</span></div><button class="link home-priority-link" data-go="5">Сводка по проекту '+icon('ArrowUpRight',15)+'</button></div><p class="home-priority-caption">'+(items.length?(urgent?'Приоритетных: '+urgent+' · ':'')+'Решения и отклонения, которые стоит проверить в первую очередь.':'Сейчас нет отклонений, требующих вмешательства.')+'</p><div class="home-priority-grid">'+items.map(x=>'<button class="home-priority-item home-priority-level'+x.level+'" '+x.action+'><i class="home-glyph">'+icon(x.icon,18)+'</i><div><small>'+x.label+'</small><h3>'+x.title+'</h3><p>'+x.detail+'</p><span class="home-priority-cta">'+x.cta+' '+icon('ArrowUpRight',14)+'</span></div></button>').join('')+'</div><small class="founderFootnote">Сигналы рассчитаны на демонстрационных данных CRM.</small></section>';
+}
+function homeDeptCard(t){
+ const x=deptReading(t), sales=t===1, fields=sales?[['Оплаты',num(A.sales)],['Конверсия',pct(A.conv)],['Средний чек',rub(A.avg)]]:[['Расходы',rub(A.spend)],['Цена заявки',rub(A.cpl)],['ROAS',fmt('roas',A.roas)]];
+ return '<section class="card home-dept-card"><div class="bar"><span class="home-card-title"><i class="home-glyph">'+icon(navicons[t],19)+'</i><h2>'+titles[t]+'</h2></span>'+sig(x.level)+'</div><div class="home-dept-metrics">'+fields.map(([l,v])=>'<div><small>'+l+'</small><strong>'+v+'</strong></div>').join('')+'</div><div class="home-dept-reading"><p>'+x.text+'</p><small>'+x.extra+'</small></div><div class="bar home-dept-actions"><button class="link" '+x.link+'>'+x.cta+' '+icon('ArrowUpRight',15)+'</button><button class="pill home-content" data-go="'+t+'">Отчёт отдела '+icon('ArrowRight',15)+'</button></div></section>';
+}
+function homeContentOverview(){
+ const p=bestPost(postList(0));
+ return '<div class="home-content-insights"><section class="card home-insight-card"><div class="home-card-title"><i class="home-glyph">'+icon('Sparkles',19)+'</i><h2>Контент · что протестировать</h2></div><div class="home-insight-main"><h3>'+(p?'«'+escPost(p.title)+'»':'Последние публикации')+'</h3><p>'+(p?ratioMetric(p.ratio)+' к медиане просмотров на площадке. Проверить, приводит ли формат подписчиков и заявки.':'Сравнить форматы по просмотрам и конверсии.')+'</p></div><button class="pill home-content" data-home-content="'+(p?.net||0)+'">Разобрать публикации '+icon('ArrowUpRight',15)+'</button></section><section class="card home-insight-card"><div class="home-card-title"><i class="home-glyph">'+icon('ScanLine',19)+'</i><h2>Радар рынка</h2></div><div class="home-insight-main"><div class="home-radar-stats"><strong>'+trendAccounts.length+'<small>аккаунтов</small></strong><strong>'+textRadar.length+'<small>материалов и обсуждений</small></strong></div><p>Выбрать темы из статей, обсуждений и конкурентных форматов для следующего теста.</p></div><button class="pill home-content" data-home-content="6">Trendwatching '+icon('ArrowUpRight',15)+'</button></section></div>';
+}
+
 function founderHome(){
  const launch=focusMode==='launch',m=homeLaunchModel();
  return `<div class="founderModeBar"><div class="home-modes" role="group" aria-label="Режим главной страницы">
  <button type="button" data-home-mode="auto" aria-pressed="${!launch}">${icon('Waypoints',16)}Автоворонки</button><button type="button" data-home-mode="launch" aria-pressed="${launch}">${icon('Flag',16)}Запуск</button></div>
  <small>${launch?`Запуск · ${m.launchDate} · ${m.remaining} дней до старта`:`Результаты · ${period(now)} · демоданные продаж`}</small></div>
+ ${homePriority(launch,m)}
  ${launch?homeLaunchKPIs(m):homeBusinessKPIs()}
+  <div class="home-section-title"><h2>${launch?"Запуск и динамика аудитории":"Динамика бизнеса"}</h2><p>${launch?"План, темп и прогноз":"Выручка, площадки и конверсия форматов"}</p></div>
+ ${launch?"":homeRevenue()}
  <div class="founderGrid">${launch?homeLaunchFunnel(m)+homePlatformGrowth():homePlatformGrowth()+homeFormats()}</div>
- ${homeSignals(launch,m)}`;
+ ${launch?`<div class="home-section-title"><h2>Подготовка к запуску</h2><p>Контент и ответственные</p></div><div class="home-launch-work">${homeLaunchProgress()}${homeLaunchTasks()}</div>`:""}
+ <div class="home-section-title"><h2>Обзор по отделам</h2><p>Продажи, маркетинг, продукты и команда · демоданные</p></div>
+ <div class="home-dept-grid">${homeDeptCard(1)}${homeDeptCard(2)}${homeProducts()}${homeTeam()}</div>
+ <div class="home-section-title"><h2>Контент и рынок</h2><p>Идеи для роста и анализ конкурентов</p></div>
+ ${homeContentOverview()}`;
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-home-content]');if(!b)return;
