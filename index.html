@@ -608,31 +608,31 @@ nav .pill{padding:0 clamp(12px,1.08vw,21px)}
 .home-modes button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:37px;padding:0 15px;border-radius:21px;color:#455972;font-size:13px;font-weight:600;white-space:nowrap}
 .home-modes button:hover{background:#ffffffb8}
 .home-modes button[aria-pressed=true]{background:#1b2737;color:#fff;box-shadow:0 3px 8px #132a4d23}
-.home-content-grid{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);gap:var(--gap)}
+.home-content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .home-content-grid>.card{background:#ffffffb9}
 .home-content-grid .home-audience,.home-content-grid .home-launch{background:linear-gradient(124deg,#e9f4ffc7,#d1e6ffeb 74%,#c6defbe3);border-color:#fff}
 .home-content-grid .home-launch{background:linear-gradient(127deg,#e9efffd9,#d4e6fdeb 78%,#c4d9f6e8)}
-.home-audience,.home-launch{display:flex;flex-direction:column;align-items:flex-start;min-height:310px;gap:9px}
-.home-audience .art,.home-launch .art{opacity:.63;mask-image:linear-gradient(90deg,transparent 11%,black 72%)}
+.home-audience,.home-launch{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-block:clamp(17px,1.4vw,23px)}
+.home-audience .art,.home-launch .art{opacity:.48;mask-image:linear-gradient(90deg,transparent 11%,black 72%)}
 .home-card-title{display:flex;min-width:0;align-items:center;gap:10px}
-.home-card-title h2{color:#24364b;font-size:clamp(16px,1.3vw,22px);font-weight:610;line-height:1.28}
+.home-card-title h2,.homeReport .home-card-title{color:#24364b;font-size:clamp(16px,1.3vw,21px);font-weight:610;line-height:1.28}
 .home-glyph{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:13px;background:#dcecffb2;color:#3067a9}
 .home-audience .home-glyph,.home-launch .home-glyph{background:#ffffffe3}
 .home-muted{color:#516780;font-size:13px;line-height:1.5}
 .home-audience-metric,.home-launch-metric,.home-team-total{display:flex;align-items:baseline;gap:8px 12px;flex-wrap:wrap}
 .home-audience-metric strong,.home-launch-metric strong,.home-team-total strong{font-weight:560;letter-spacing:-.06em;line-height:1.06;font-variant-numeric:tabular-nums;color:#183150}
-.home-audience-metric strong,.home-launch-metric strong{font-size:clamp(44px,5.1vw,76px)}
+.home-audience-metric strong,.home-launch-metric strong{font-size:clamp(34px,3vw,46px)}
 .home-audience-metric span,.home-launch-metric span,.home-team-total span{font-size:14px;color:#4b6584}
 .home-audience-stat{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .home-growth{display:flex;align-items:center;gap:4px;padding:3px 9px;border-radius:20px;font-size:13px;font-weight:650;color:#234a78;background:#f8fcffda}
 .home-audience-chart{width:100%;margin-top:auto}
 .home-trend{display:block;width:100%;height:clamp(85px,10.5vw,150px);overflow:visible}
 .home-chart-dates{display:flex;justify-content:space-between;font-size:11px;color:#425c7c;margin-top:3px}
-.home-content-grid .home-decision{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:19px;background:linear-gradient(145deg,#fffefdea 10%,#f0f7ffec 74%,#e0eeffad)}
+.home-content-grid .home-decision{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:11px;padding-block:clamp(17px,1.4vw,23px);background:linear-gradient(145deg,#fffefdea 10%,#f0f7ffec 74%,#e0eeffad)}
 .home-mode-launch .home-decision .home-glyph{background:#fff0d3;color:#8f5c13}
-.home-decision-main h3{font-size:clamp(26px,3vw,45px);font-weight:530;letter-spacing:-.057em;line-height:1.09;color:#213b5d}
-.home-decision-main p{margin-top:11px;max-width:37ch;color:#46617d;font-size:clamp(13px,1.15vw,16px);line-height:1.57}
-.pill.home-content{background:#243c5d;color:#fff;border-color:#243c5d;gap:8px;font-size:13px}
+.home-decision-main h3{font-size:clamp(23px,2vw,31px);font-weight:530;letter-spacing:-.057em;line-height:1.09;color:#213b5d}
+.home-decision-main p{margin-top:7px;max-width:68ch;color:#46617d;font-size:clamp(13px,1.03vw,15px);line-height:1.49}
+.pill.home-content{height:36px;background:#243c5d;color:#fff;border-color:#243c5d;gap:8px;font-size:13px}
 .pill.home-content:hover{background:#325681;border-color:#325681;transform:translateY(-2px)}
 .home-products-list{display:grid;gap:11px;margin-top:15px}
 .home-product{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 10px}
@@ -648,17 +648,17 @@ nav .pill{padding:0 clamp(12px,1.08vw,21px)}
 .home-meter i{display:block;width:var(--amount);height:100%;border-radius:inherit;background:var(--product-color,#598fe0);transform-origin:left}
 .home-product .home-meter{grid-column:2/-1}
 .home-team-total{margin:15px 0 13px}
-.home-team-total strong{font-size:clamp(36px,4.1vw,53px)}
+.home-team-total strong{font-size:clamp(32px,2.8vw,42px)}
 .home-overdue{display:flex;gap:8px;margin:14px 0 0;font-size:12px;color:#465c74}
 .home-overdue>span{width:7px;height:7px;margin-top:5px;flex:none;border-radius:50%;background:#c3771e}
 .home-overdue b{color:#795019}
 .home-overdue p{margin-top:3px;line-height:1.4}
 .home-team-link{margin-top:11px}
 .home-blank{margin-top:14px}
-.home-launch-metric{margin:9px 0 0}
+.home-launch-metric{margin:8px 0 0}
 .home-launch-date{font-size:14px;color:#465d7a}
 .home-launch-date b{font-weight:680;color:#223a5d}
-.home-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch;gap:14px;margin:auto 0 0;padding:27px 0 0;list-style:none}
+.home-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch;gap:14px;margin:auto 0 0;padding:14px 0 0;list-style:none}
 .home-timeline li{position:relative;display:grid;justify-items:start;align-content:start;gap:8px;font-size:12px;color:#4c6381;line-height:1.35}
 .home-timeline li>span{z-index:1;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid #91adcde0;background:#eaf4ff;color:#295f9e}
 .home-timeline li:not(:last-child)::after{content:'';position:absolute;top:11px;left:22px;right:-14px;height:1px;background:#99b2d3}
@@ -675,44 +675,57 @@ nav .pill{padding:0 clamp(12px,1.08vw,21px)}
 .home-task-list small{display:block;margin-top:3px;font-size:11.5px}
 .home-task-dot{display:block;width:8px;height:8px;flex:none;margin-top:5px;border-radius:50%;border:1px solid #7898bc}
 .home-task-alert{border-color:#b67b27;background:#dcab57}
-.home-revenue{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(60px,.7fr) auto;align-items:center;gap:10px 24px;padding-top:16px;padding-bottom:16px}
-.home-revenue .home-card-title h2{font-size:15px}
-.home-revenue .home-glyph{width:32px;height:32px}
-.home-revenue-amount,.home-revenue-plan{display:grid;gap:3px;line-height:1.25;white-space:nowrap}
-.home-revenue-plan{text-align:right}
-.home-revenue-amount strong,.home-revenue-plan strong{color:#2c476a;font-variant-numeric:tabular-nums;font-weight:660;font-size:16px}
-.home-revenue-amount small,.home-revenue-plan small{font-size:11.5px}
-.home-trend.home-trend-mini{height:38px;max-width:200px;justify-self:end}
-@media(prefers-reduced-motion:no-preference){.home-meter i,.home-production-meter{animation:stretch .75s var(--ease) backwards}.home-trend{animation:draw .85s var(--ease) backwards}}
-@media(max-width:850px){
- .home-content-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .home-revenue{gap:9px 15px}.home-audience,.home-launch{min-height:265px}
-}
-@media(max-width:620px){
- .home-content-grid{grid-template-columns:minmax(0,1fr)}
- .home-audience,.home-launch{min-height:235px;gap:7px}
- .home-audience-metric strong,.home-launch-metric strong{font-size:clamp(39px,12vw,60px)}
- .home-card-title{gap:8px}.home-glyph{width:31px;height:31px;border-radius:11px}
- .home-growth{font-size:12px}.home-muted{font-size:12px}.home-trend{height:86px}
- .home-decision-main h3{font-size:27px}.home-decision-main p{margin-top:8px}
- .home-content-grid .home-decision{gap:12px}.pill.home-content{height:37px;font-size:12px}
- .home-revenue{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 9px}
- .home-revenue .home-card-title{grid-column:1;grid-row:1}.home-trend.home-trend-mini{grid-column:2;grid-row:1;height:28px;max-width:95px}
- .home-revenue-amount,.home-revenue-plan{grid-row:2}
- .home-revenue-amount,.home-revenue-plan{white-space:normal}
- .home-revenue-plan small,.home-revenue-amount small{font-size:10.5px}
- .home-timeline{padding-top:18px}.home-timeline li{font-size:11px}
-}
 
-.homeReports{display:grid;grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:var(--gap)}
-.homeReport,.home-product{text-align:left;width:100%}.homeReport p{margin:15px 0}.homeReport .bar{flex-wrap:wrap;gap:6px}.homeReport:hover,.home-product:hover{color:#185298}.homeReport{display:flex;flex-direction:column;justify-content:space-between}.homeReport>.bar{width:100%}
+.home-audience-chart .home-trend{height:clamp(65px,5.1vw,83px)}
+.home-revenue{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px clamp(22px,4vw,74px)}
+.home-revenue .home-card-title{grid-column:1;grid-row:1}
+.home-revenue-amount{grid-column:1;grid-row:2}
+.home-revenue-chart{grid-column:2;grid-row:1/3;min-width:0}
+.home-revenue-chart .home-trend{height:clamp(80px,6.8vw,110px)}
+.home-revenue-plan{grid-column:3;grid-row:1/3;text-align:right}
+.home-revenue-plan .home-meter{margin-top:10px}
+.home-revenue-amount,.home-revenue-plan{display:grid;gap:6px;line-height:1.25}
+.home-revenue-amount strong,.home-revenue-plan strong,.home-report-stat strong{color:#1d3858;font-variant-numeric:tabular-nums;font-weight:540;letter-spacing:-.043em;font-size:clamp(29px,2.5vw,39px);line-height:1.15}
+.home-revenue-amount small,.home-revenue-plan small{font-size:13px;color:#516780}
+.homeReports{display:grid;grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.homeReport,.home-product{text-align:left;width:100%}
+.homeReport{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+.homeReport>.bar{width:100%;flex-wrap:wrap;gap:8px}
+.homeReport .link{margin-top:auto;font-size:14px}
+.homeReport:hover{background:#fff;transform:translateY(-2px);box-shadow:0 12px 30px #3552750d}
+.home-product:hover,.homeReport:hover .link{color:#185298}
+.home-report-stat{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;color:#516780}
+.report-delta{align-self:center;border-radius:20px;padding:4px 10px;background:#e6effc;color:#2c609e;font-size:13px;font-weight:600}
+.report-delta.loss{background:#f5ece8;color:#8a5042}
+.report-note{font-size:clamp(14px,1.06vw,16px);line-height:1.55;color:#3b516c}
+@media(prefers-reduced-motion:no-preference){.home-meter i,.home-production-meter{animation:stretch .75s var(--ease) backwards}.home-trend{animation:draw .85s var(--ease) backwards}}
+@media(max-width:900px){
+ .home-revenue{grid-template-columns:minmax(0,1fr) auto;gap:10px 20px}
+ .home-revenue-chart{grid-column:1/-1;grid-row:3}
+ .home-revenue-plan{grid-column:2;grid-row:1/3}
+ .home-report-stat{gap:6px 8px}.homeReport .signal{font-size:11px}
+}
+@media(max-width:700px){
+ .home-content-grid,.homeReports{grid-template-columns:minmax(0,1fr)}
+ .home-card-title{gap:8px}.home-glyph{width:31px;height:31px;border-radius:11px}
+ .home-growth{font-size:12px}.home-muted{font-size:12px}
+ .home-audience-chart .home-trend{height:56px}
+ .home-audience-metric strong,.home-launch-metric strong{font-size:33px}
+ .home-decision-main h3{font-size:24px}.pill.home-content{font-size:12px}
+ .home-revenue{grid-template-columns:1.25fr 1fr;gap:14px 9px}
+ .home-revenue .home-card-title{grid-column:1/-1}.home-revenue .home-card-title button{margin-left:auto}
+ .home-revenue-plan{grid-row:2}.home-revenue-plan .home-meter{display:none}
+ .home-revenue-amount,.home-revenue-plan{align-self:start}
+ .home-revenue-amount strong,.home-revenue-plan strong{font-size:clamp(20px,6.2vw,28px)}
+ .home-revenue-amount small,.home-revenue-plan small{font-size:11px}
+ .home-revenue-chart .home-trend{height:70px}
+ .home-timeline{padding-top:12px;gap:9px}.home-timeline li{font-size:11px}
+ .homeReport{gap:12px}.homeReport .link{font-size:13px}
+}
 .home-audience .home-card-title{width:100%}.home-audience .home-card-title button{margin-left:auto}
 .home-audience-chart,.mediaGraph{position:relative}.netTip{position:absolute;top:8%;white-space:nowrap;pointer-events:none;border-radius:20px;background:#1f334d;color:white;padding:7px 12px;font-size:12px;box-shadow:0 10px 24px #223a6122}
 .home-overdue{text-align:left}.home-overdue:hover{text-decoration:underline}
 @media(min-width:791px) and (min-height:920px){.pubLeft{position:sticky;top:90px;align-self:start}}
-@media(max-width:620px){.home-revenue .home-card-title{gap:4px}.home-revenue .home-card-title .circ{width:27px;height:27px}}
-
-
 </style></head>
 <body class="boot"><section id="welcome" aria-label="Приветствие"><div class="startbrand"></div><div class="introframe"><div class="orbslot"></div><div class="progressbar"><span></span></div><div class="greeting"><h1>Приветствую, Яна!</h1></div></div></section><div id="workspace" inert><div id="ambient"></div>
 <header><div class="shell top"><button class="logo" data-go="0" aria-label="Brain Programming, на главную"><span id="mark"></span><span>Brain<br>Programming</span></button>
@@ -1984,7 +1997,7 @@ const networks=['Все площадки','Instagram','YouTube','Telegram','Thre
 const networkId=[0,1,2,2,3,4];
 function audienceAt(day,net=0){
  if(!net)return [1,2,3,4].reduce((s,n)=>s+audienceAt(day,n),0);
- const total=[0,84210,42600,38170,21440][net],growth=[0,2820,1460,1280,860][net],t=(180-day)/30;
+ const total=[0,257000,130000,116500,65500][net],growth=[0,2820,1460,1280,860][net],t=(180-day)/30;
  return total-Math.round(growth*(Math.min(t,1)+.79*Math.max(0,t-1)+Math.sin(Math.PI*t)*(.055*Math.sin(t*12+net)+.016*Math.sin(35*t+net))));
 }
 const postCopy=[
@@ -2171,20 +2184,20 @@ const homeLaunchLead = 5;
 const homeReadyPosts = 9;
 const homePlannedPosts = 12;
 
-function homeTrend(values, id, label, compact = false) {
+function homeTrend(values, id, label) {
  const width = 480;
- const height = compact ? 54 : 124;
+ const height = 124;
  const data = values.length === 1 ? [values[0], values[0]] : values;
  const min = Math.min(...data), max = Math.max(...data);
  const points = data.map((value, i) => [5 + (width - 10) * i / (data.length - 1), height - 12 - (max === min ? .5 : (value - min) / (max - min)) * (height - 24)]);
  const path = curve(points);
  const [x, y] = points.at(-1);
- return `<svg class="home-trend${compact ? ' home-trend-mini' : ''}" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="${label}">
+ return `<svg class="home-trend" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="${label}">
  <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c9ff4" stop-opacity=".42"/><stop offset="1" stop-color="#a8d1ff" stop-opacity=".04"/></linearGradient></defs>
- ${compact ? '' : [16, 62, 108].map(row => `<path d="M5 ${row}H475" stroke="#5d83b6" stroke-opacity=".19" stroke-dasharray="3 5"/>`).join('')}
+ ${[16, 62, 108].map(row => `<path d="M5 ${row}H475" stroke="#5d83b6" stroke-opacity=".19" stroke-dasharray="3 5"/>`).join('')}
  <path d="${path} L${x} ${height}H5Z" fill="url(#${id})"/>
  <path class="home-trend-line" d="${path}" fill="none" stroke="#3f7fd8" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
- ${compact ? '' : `<circle cx="${x}" cy="${y}" r="5" fill="#3a7cd7" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/>`}</svg>`;
+ <circle cx="${x}" cy="${y}" r=".1" stroke="#fff" stroke-width="12" vector-effect="non-scaling-stroke"/><circle cx="${x}" cy="${y}" r=".1" stroke="#3a7cd7" stroke-width="8" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
 function homeAudience() {
@@ -2278,13 +2291,22 @@ function homeRevenue() {
  const target = plan('revenue');
  const percent = 100 * div(A.revenue, target);
  const growth = inc(A.revenue, B.revenue);
- const data = seriesOf(now,'revenue',Math.max(1,Math.ceil(now.length / 28))).map(item => item.n);
+ const data = seriesOf(now,'revenue').map(item => item.n);
  return `<section class="card home-revenue">
- <div class="home-card-title"><span class="home-glyph">${icon('Wallet',17)}</span><h2>Динамика выручки</h2>${jump('data-metric="revenue"','Сравнить выручку')}</div>
+ <div class="home-card-title"><span class="home-glyph">${icon('Wallet',19)}</span><h2>Динамика выручки</h2>${jump('data-metric="revenue"','Сравнить выручку')}</div>
  <div class="home-revenue-amount"><strong>${rub(A.revenue)}</strong><small>${growth === null ? 'Нет базы для сравнения' : `${growth > 0 ? '+' : ''}${pct(growth)} к прошлому периоду`}</small></div>
- ${homeTrend(data,'homeRevenueFill','График выручки за выбранный период',true)}
- <div class="home-revenue-plan"><strong>${pct(percent)}</strong><small>${planLabel()} · ${rub(target)}</small></div>
+ <div class="home-revenue-chart">${homeTrend(data,'homeRevenueFill','График выручки по дням')}<div class="home-chart-dates"><span>${date(now[0].date)}</span>${span>1?`<span>${date(now.at(-1).date)}</span>`:''}</div></div>
+ <div class="home-revenue-plan"><strong>${pct(percent)}</strong><small>${planLabel()} · ${rub(target)}</small><div class="home-meter"><i style="--amount:${Math.min(100,percent)}%"></i></div></div>
  </section>`;
+}
+
+function homeReport(t) {
+ const x=deptReading(t), key=t===1?'sales':'roas';
+ return `<button class="card homeReport" data-go="${t}">
+ <span class="bar"><span class="home-card-title"><span class="home-glyph">${icon(navicons[t],19)}</span>${navs[t]}</span>${sig(x.level)}</span>
+ <span class="home-report-stat"><strong>${fmt(key,A[key])}</strong><span>${t===1?({one:'оплата',few:'оплаты',many:'оплат'})[new Intl.PluralRules('ru').select(A.sales)]:'отдача от рекламы'}</span>${B[key]?`<span class="report-delta ${A[key]<B[key]?'loss':''}" title="К периоду ${period(prev)}">${change(A[key],B[key])}</span>`:''}</span>
+ <span class="report-note">${x.text}</span>
+ <span class="link">Отчёт отдела ${icon('ArrowUpRight',15)}</span></button>`;
 }
 
 function founderHome() {
@@ -2293,7 +2315,7 @@ function founderHome() {
  <button type="button" data-home-mode="auto" aria-pressed="${!launch}">${icon('Waypoints',16)}Автоворонки</button>
  <button type="button" data-home-mode="launch" aria-pressed="${launch}">${icon('Flag',16)}Запуск</button>
  </div><div class="home-content-grid${launch ? ' home-mode-launch' : ''}">
- ${launch ? homeLaunch() : homeAudience()}${homeDecision(launch)}${launch ? homeLaunchProgress() + homeLaunchTasks() : homeProducts() + homeTeam()}${homeRevenue()}<div class="homeReports">${[1,2].map(t=>{const x=deptReading(t);return `<button class="card homeReport" data-go="${t}"><span class="bar"><span class="row">${icon(navicons[t])}${navs[t]}</span>${sig(x.level)}</span><p>${x.text}</p><span class="link">Отчёт отдела ${icon('ArrowUpRight',15)}</span></button>`}).join('')}</div>
+ ${launch ? homeLaunch() : homeAudience()}${homeDecision(launch)}${launch ? homeLaunchProgress() + homeLaunchTasks() : homeProducts() + homeTeam()}${homeRevenue()}<div class="homeReports">${homeReport(1)}${homeReport(2)}</div>
  </div>`;
 }
 
@@ -2305,6 +2327,7 @@ document.addEventListener('click', event => {
  render();
  if (fromKeyboard) document.querySelector(`[data-home-mode="${focusMode}"]`)?.focus({preventScroll:true});
 });
+
 
 let toastId,closeId,resizeId;
 function toast(text){$('#toast').textContent=text;$('#toast').className='shown';clearTimeout(toastId);toastId=setTimeout(()=>$('#toast').className='',2400)}
